@@ -12,3 +12,6 @@ spring:
 jwt:
   secret: ${JWT_SECRET}
   access-expiration: ${JWT_ACCESS_EXPIRATION:3600}
+
+app:
+  frontend-origin: ${FRONTEND_ORIGIN:https://umcine-nine.vercel.app}
